@@ -1,0 +1,91 @@
+body{
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+input{
+    width: 70%;
+    padding: 10px;
+}
+
+button{
+    padding: 10px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    list-style: none;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: gray;
+}
+
+.filters{
+    margin-top: 15px;
+}
+
+.filters button{
+    margin-right: 10px;
+}
+#clearCompleted{
+    margin-top:10px;
+    margin-bottom:10px;
+}
+.dark{
+    background-color: #121212;
+    color: white;
+}
+
+.dark input{
+    background-color: #333;
+    color: white;
+    border: 1px solid #666;
+}
+
+.dark button{
+    background-color: #444;
+    color: white;
+}
+
+.dark li{
+    border-color: #666;
+}
+small{
+    color: gray;
+    font-size: 12px;
+}
+.overdue {
+    color: red;
+    font-weight: bold;
+}
+.input-container{
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.field{
+    display: flex;
+    flex-direction: column;
+}
+
+.field label{
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
